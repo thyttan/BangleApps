@@ -183,13 +183,6 @@ module.exports = {
       "no-undef"
     ]
   },
-  "apps/lcars/lcars.app.js": {
-    "hash": "297b92373c9e8db3ba31cb3aa42909d18a1951eef9bd7e8e0847957aa411765d",
-    "rules": [
-      "no-unused-vars",
-      "no-undef"
-    ]
-  },
   "apps/widagps/widget.js": {
     "hash": "a58cdc481962575ef0aa0bfaedcc1f9de3ce966218c5b16168d8ed8b4b9672b8",
     "rules": [
@@ -672,12 +665,6 @@ module.exports = {
       "no-undef"
     ]
   },
-  "apps/noteify/app.js": {
-    "hash": "f0a403bcae6d1d4b9c019dc4ab335f9936c782115010a5e5f9e0cf7db2e9cb50",
-    "rules": [
-      "no-undef"
-    ]
-  },
   "apps/neonx/neonx.settings.js": {
     "hash": "39df1566e1e4fb139076c34f1db098304b973f1c1df0d60ba655942b21b948af",
     "rules": [
@@ -770,12 +757,6 @@ module.exports = {
   },
   "apps/keytimer/keypad.js": {
     "hash": "26df9a67b28d3767c7bfe6bb597c6bbb0c70f77fe29f4b21e99c24de62c84586",
-    "rules": [
-      "no-undef"
-    ]
-  },
-  "apps/keytimer/common.js": {
-    "hash": "5cd0e0e924eefa951240330eaf483338003fcb0cc106d140210a8605172e4bb8",
     "rules": [
       "no-undef"
     ]
